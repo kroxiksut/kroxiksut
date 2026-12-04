@@ -1,8 +1,15 @@
 # Open-source contributions
 
-Pull requests I have sent to projects I use, grouped by project. Statuses are updated from time to time.
+Open-source projects I contribute to and help maintain, grouped by project. Statuses are updated from time to time.
 
-Last updated: 2026-10-26.
+Last updated: 2026-12-05.
+
+## [FerrisETW](https://github.com/n4r1b/ferrisetw)
+
+Rust library for consuming Windows Event Tracing for Windows (ETW) events.
+
+Helping maintain the project, including fixes to ETW event parsing.
+
 
 ## [Mamonsu](https://github.com/postgrespro/mamonsu)
 
@@ -18,8 +25,8 @@ Rust bindings for the WireGuard Wintun driver on Windows.
 
 | Opened | Pull request | What it does | Status |
 | --- | --- | --- | --- |
-| 2026-10-19 | [#22](https://github.com/tun2proxy/wintun-bindings/pull/22) | Checks the signature of `wintun.dll` before loading it, so none of its code runs before the check, and keeps the file locked until it is loaded. | Under review |
-| 2026-10-19 | [#23](https://github.com/tun2proxy/wintun-bindings/pull/23) | Documents how the receive functions report a session shutdown, with a doctest showing how to tell it apart from other errors. | Under review |
+| 2026-10-19 | [#22](https://github.com/tun2proxy/wintun-bindings/pull/22) | Checks the signature of `wintun.dll` before loading it, so none of its code runs before the check, and keeps the file locked until it is loaded. | Merged |
+| 2026-10-19 | [#23](https://github.com/tun2proxy/wintun-bindings/pull/23) | Documents how the receive functions report a session shutdown, with a doctest showing how to tell it apart from other errors. | Merged |
 
 ## [tappers](https://github.com/pkts-rs/tappers)
 
